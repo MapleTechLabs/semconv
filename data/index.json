@@ -1,6 +1,22 @@
 {
-	"generatedAt": "2026-11-20T01:28:57Z",
+	"generatedAt": "2026-11-20T21:21:23Z",
 	"releases": [
+		{
+			"source": "genai",
+			"tag": "afd3ff6",
+			"version": "2026-11-20.3",
+			"publishedAt": "2026-11-20T21:21:23Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/afd3ff6b73b60ca3744fd26739438d4e21fe527a",
+			"body": "Document how to aggregate token usage across spans (#736)"
+		},
+		{
+			"source": "genai",
+			"tag": "7cb940f",
+			"version": "2026-11-20.2",
+			"publishedAt": "2026-11-20T20:43:02Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/7cb940f24deafb12198ed6566c2272cdc77093c2",
+			"body": "Use rpc.status_code instead of deprecated rpc.response.status_code in MCP (#732)"
+		},
 		{
 			"source": "genai",
 			"tag": "622b2b6",
