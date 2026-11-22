@@ -1,6 +1,14 @@
 {
-	"generatedAt": "2026-11-20T21:21:23Z",
+	"generatedAt": "2026-11-21T18:47:37Z",
 	"releases": [
+		{
+			"source": "genai",
+			"tag": "63df372",
+			"version": "2026-11-21",
+			"publishedAt": "2026-11-21T18:47:37Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/63df37263927c3d80da4668ad1541698751de7cd",
+			"body": "Relax `gen_ai.provider.name` on `gen_ai.client.invoke_agent` to Conditionally Required (#707)"
+		},
 		{
 			"source": "genai",
 			"tag": "afd3ff6",
