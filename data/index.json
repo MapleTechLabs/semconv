@@ -1,6 +1,14 @@
 {
-	"generatedAt": "2026-11-23T17:25:21Z",
+	"generatedAt": "2026-11-24T17:11:23Z",
 	"releases": [
+		{
+			"source": "genai",
+			"tag": "0e6a0b8",
+			"version": "2026-11-24",
+			"publishedAt": "2026-11-24T17:11:23Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/0e6a0b845f99a15992218cca220d6b734157158c",
+			"body": "Make non-discriminator fields optional in GenAI JSON schemas (#688)"
+		},
 		{
 			"source": "spec",
 			"tag": "v1.63.0",
