@@ -1,6 +1,30 @@
 {
-	"generatedAt": "2026-11-24T17:11:23Z",
+	"generatedAt": "2026-11-24T22:58:38Z",
 	"releases": [
+		{
+			"source": "genai",
+			"tag": "e2f2e2d",
+			"version": "2026-11-24.4",
+			"publishedAt": "2026-11-24T22:58:38Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/e2f2e2dc19ad97397cdd0dc008a3207fc567c42a",
+			"body": "Clarify finish reasons for caller-closed streams (#678)"
+		},
+		{
+			"source": "genai",
+			"tag": "d94f5ad",
+			"version": "2026-11-24.3",
+			"publishedAt": "2026-11-24T22:03:51Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/d94f5ad30911d102107e88acdf2ce65b17dda9dd",
+			"body": "Treat tool definitions as opt-in content (#722)"
+		},
+		{
+			"source": "genai",
+			"tag": "b7f0461",
+			"version": "2026-11-24.2",
+			"publishedAt": "2026-11-24T18:42:20Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/b7f04619aa394bdc622a9e41913872d7bf201566",
+			"body": "Add `gen_ai.request.service_tier` and `gen_ai.response.service_tier` (#718)"
+		},
 		{
 			"source": "genai",
 			"tag": "0e6a0b8",
