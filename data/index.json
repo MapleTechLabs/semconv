@@ -1,6 +1,22 @@
 {
-	"generatedAt": "2026-11-24T22:58:38Z",
+	"generatedAt": "2026-11-25T21:53:05Z",
 	"releases": [
+		{
+			"source": "genai",
+			"tag": "81b5d43",
+			"version": "2026-11-25.2",
+			"publishedAt": "2026-11-25T21:53:05Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/81b5d438519f868a186bff088d9de24aefdb2f6b",
+			"body": "Keep service-tier labels consistent on streaming timing metrics (#761)"
+		},
+		{
+			"source": "genai",
+			"tag": "5dc0461",
+			"version": "2026-11-25",
+			"publishedAt": "2026-11-25T20:04:40Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/5dc04610b510bddb9968db8bf6b900402e254913",
+			"body": "Clarify GenAI time-per-output-chunk measurement (#720)"
+		},
 		{
 			"source": "genai",
 			"tag": "e2f2e2d",
