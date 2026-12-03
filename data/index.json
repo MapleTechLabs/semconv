@@ -1,6 +1,14 @@
 {
-	"generatedAt": "2026-11-25T21:53:05Z",
+	"generatedAt": "2026-12-02T18:22:13Z",
 	"releases": [
+		{
+			"source": "genai",
+			"tag": "c95bb3b",
+			"version": "2026-12-02",
+			"publishedAt": "2026-12-02T18:22:13Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/c95bb3b48e3113aaa168bd999983abd03bfddcbf",
+			"body": "Remove OpenAI gen_ai.client.operation.duration refinement (#743)"
+		},
 		{
 			"source": "genai",
 			"tag": "81b5d43",
