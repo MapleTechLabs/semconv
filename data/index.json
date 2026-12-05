@@ -1,6 +1,22 @@
 {
-	"generatedAt": "2026-12-04T03:44:38Z",
+	"generatedAt": "2026-12-04T22:49:32Z",
 	"releases": [
+		{
+			"source": "genai",
+			"tag": "366c18d",
+			"version": "2026-12-04.4",
+			"publishedAt": "2026-12-04T22:49:32Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/366c18d5cae0644756042093a0b14061bfa47788",
+			"body": "Add gen_ai.agent.invocation.root (#689)"
+		},
+		{
+			"source": "proto",
+			"tag": "v1.12.0",
+			"version": "1.12.0",
+			"publishedAt": "2026-12-04T17:27:05Z",
+			"url": "https://github.com/open-telemetry/opentelemetry-proto/releases/tag/v1.12.0",
+			"body": "### Added\r\n\r\n- profiles: add temporary OTLP Profiles development version metadata. [#857](https://github.com/open-telemetry/opentelemetry-proto/pull/857)\r\n- trace: add span type. [#884](https://github.com/open-telemetry/opentelemetry-proto/pull/884)\r\n\r\n### Changed\r\n\r\n- profiles: clarify that `Profile.time_unix_nano` is the start time of the profile. [#892](https://github.com/open-telemetry/opentelemetry-proto/pull/892)\r\n- common: clarify the \"unset\" semantics for the `key` and `key_strindex` fields. [#873](https://github.com/open-telemetry/opentelemetry-proto/pull/873)\r\n- docs: treat HTTP 408 Request Timeout as retryable in OTLP/HTTP. [#891](https://github.com/open-telemetry/opentelemetry-proto/pull/891)\r\n\r\n### Fixed\r\n\r\n- profiles: fix `Stack` location table example and field references in comments. [#896](https://github.com/open-telemetry/opentelemetry-proto/pull/896)\r\n\r\n## New Contributors\r\n* @xgbtxy made their first contribution in https://github.com/open-telemetry/opentelemetry-proto/pull/896\r\n* @nickinkaty made their first contribution in https://github.com/open-telemetry/opentelemetry-proto/pull/891\r\n\r\n**Full Changelog**: https://github.com/open-telemetry/opentelemetry-proto/compare/v1.11.1...v1.12.0"
+		},
 		{
 			"source": "genai",
 			"tag": "4dd33db",
