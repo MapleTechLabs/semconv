@@ -1,6 +1,22 @@
 {
-	"generatedAt": "2026-12-04T22:49:32Z",
+	"generatedAt": "2026-12-09T20:35:14Z",
 	"releases": [
+		{
+			"source": "genai",
+			"tag": "7211a3e",
+			"version": "2026-12-09.2",
+			"publishedAt": "2026-12-09T20:35:14Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/7211a3e9dd12dfcb5dbc9b60665f32dd61eb4397",
+			"body": "Don't record `null` for optional properties in GenAI JSON schemas (#771)"
+		},
+		{
+			"source": "genai",
+			"tag": "10e557e",
+			"version": "2026-12-09",
+			"publishedAt": "2026-12-09T16:38:44Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/10e557eac1032730c6fd20a6f9a98e174b979b08",
+			"body": "Add gen_ai.agent.name to client inference metrics (#764)"
+		},
 		{
 			"source": "genai",
 			"tag": "366c18d",
