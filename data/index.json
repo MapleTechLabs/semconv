@@ -1,6 +1,38 @@
 {
-	"generatedAt": "2026-12-09T20:35:14Z",
+	"generatedAt": "2026-12-11T19:55:36Z",
 	"releases": [
+		{
+			"source": "genai",
+			"tag": "203e363",
+			"version": "2026-12-11.3",
+			"publishedAt": "2026-12-11T19:55:36Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/203e363943bd35b0f1d32cc9ba8bc17bb64b181d",
+			"body": "Link MCP span notes to context propagation guidance (#788)"
+		},
+		{
+			"source": "genai",
+			"tag": "c8a6d48",
+			"version": "2026-12-11.2",
+			"publishedAt": "2026-12-11T19:55:30Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/c8a6d48a0e32b02ca5bf156c08fae79fa14e3844",
+			"body": "Memory span kind is always CLIENT (#783)"
+		},
+		{
+			"source": "genai",
+			"tag": "7c8ed01",
+			"version": "2026-12-11",
+			"publishedAt": "2026-12-11T18:03:38Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/7c8ed01183bf646d8c55d3754d23cb6986af7f47",
+			"body": "Scope gen_ai.client.operation.duration to explicitly listed operations (#746)"
+		},
+		{
+			"source": "genai",
+			"tag": "2e004c8",
+			"version": "2026-12-10",
+			"publishedAt": "2026-12-10T23:13:15Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/2e004c89a332b3c2b08bcd015391cc9282bb5abf",
+			"body": "gen-ai: record token usage on fetch_response spans (#516)"
+		},
 		{
 			"source": "genai",
 			"tag": "7211a3e",
