@@ -95,6 +95,12 @@ export interface Catalog {
 	/** Deprecated attribute -> its successor. */
 	readonly renames: ReadonlyMap<string, string>
 	/**
+	 * Deprecated metric -> its successor, and the release that deprecated it (null when it was already
+	 * deprecated at the oldest tracked release). Metrics have no lifecycle, so `since` is read off the
+	 * snapshots.
+	 */
+	readonly metricRenames: ReadonlyMap<string, { readonly to: string; readonly since: string | null }>
+	/**
 	 * Attributes the GenAI registry defines, live, keyed by id. 59 of them also
 	 * exist in semantic-conventions as deprecated "Moved to..." stubs, so this is
 	 * what tells a page that a dead-looking attribute is alive elsewhere.
@@ -237,6 +243,17 @@ async function build(): Promise<Catalog> {
 		if (attribute.deprecated?.renamedTo) renames.set(attribute.id, attribute.deprecated.renamedTo)
 	}
 
+	const metricRenames = new Map<string, { to: string; since: string | null }>()
+	const oldestFirst = [...semconv.versions].reverse()
+	for (const metric of semconv.latest.metrics) {
+		const to = metric.deprecated?.renamedTo
+		if (!to) continue
+		const first = oldestFirst.find((version) =>
+			semconv.snapshot(version).metrics.some((m) => m.name === metric.name && m.deprecated?.renamedTo === to),
+		)
+		metricRenames.set(metric.name, { to, since: first === undefined || first === oldestFirst[0] ? null : first })
+	}
+
 	const namespaceCounts = new Map<string, number>()
 	for (const attribute of semconv.latest.attributes) {
 		namespaceCounts.set(attribute.namespace, (namespaceCounts.get(attribute.namespace) ?? 0) + 1)
@@ -254,6 +271,7 @@ async function build(): Promise<Catalog> {
 		signals: semconv.latest.signals,
 		lifecycle,
 		renames,
+		metricRenames,
 		genaiLive,
 		linkableAttributes,
 		namespaces: [...namespaceCounts.entries()]
