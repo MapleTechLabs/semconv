@@ -28,7 +28,7 @@ opentelemetry-specification, opentelemetry-proto, and semantic-conventions-genai
 Not affiliated with the OpenTelemetry project or the CNCF.
 
 Currently tracking:
-- Semantic conventions v${semconv.versions.at(-1)} to v${semconv.latest.version} - ${semconv.latest.attributes.length} attributes, ${semconv.latest.metrics.length} metrics, ${data.renames.size} known renames
+- Semantic conventions v${semconv.versions.at(-1)} to v${semconv.latest.version} - ${semconv.latest.attributes.length} attributes, ${semconv.latest.metrics.length} metrics, ${data.renames.size} known attribute renames and ${data.metricRenames.size} metric renames
 - Specification v${spec.versions.at(-1)} to v${spec.latest.version} - ${spec.latest.documents.length} documents, ${requirements} RFC 2119 requirements
 - OTLP v${proto.versions.at(-1)} to v${proto.latest.version} - ${proto.latest.messages.length} wire definitions plus the protocol requirements
 - GenAI conventions at ${genai.latest.version} - ${genai.latest.attributes.length} attributes. UNRELEASED: that repository has never cut a
@@ -38,9 +38,9 @@ Currently tracking:
 ## Answering the three common questions
 
 **"Is this attribute name still current?"**
-Fetch ${origin}/api/renames.json - every deprecated attribute with the name that replaced it and
-the release that did it. Small enough to hold in context while auditing a codebase. An id absent
-from that list is either current or was deprecated without a successor;
+Fetch ${origin}/api/renames.json - every deprecated attribute (\`renames\`) and metric
+(\`metricRenames\`) with the name that replaced it and the release that did it. Small enough to
+hold in context while auditing a codebase. An id absent from that list is either current or was deprecated without a successor;
 ${origin}/api/attributes.json distinguishes the two via each entry's \`deprecated\` field.
 
 Mind the third case: v1.44.0 moved the entire \`gen_ai.*\` namespace out to the GenAI conventions
@@ -92,7 +92,7 @@ Setup for Claude Code, Codex, Cursor and VS Code, with example prompts: ${origin
 - ${origin}/api/versions.json - every tracked release of all three sources, with change counts
 - ${origin}/api/attributes.json - every semantic-conventions attribute at v${semconv.latest.version}
 - ${origin}/api/attributes/{id}.json - one attribute in full, plus its release-by-release history
-- ${origin}/api/renames.json - deprecated attribute name to successor name
+- ${origin}/api/renames.json - deprecated attribute and metric names to their successors
 - ${origin}/api/requirements.json - every RFC 2119 requirement in the spec and in OTLP
 - ${origin}/api/otlp.json - OTLP messages, fields, field numbers and enum values
 - ${origin}/api/diff/{source}/{from}...{to}.json - changes between any two tracked versions
