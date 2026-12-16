@@ -1,6 +1,14 @@
 {
-	"generatedAt": "2026-12-14T19:24:27Z",
+	"generatedAt": "2026-12-15T16:58:08Z",
 	"releases": [
+		{
+			"source": "genai",
+			"tag": "62e8e41",
+			"version": "2026-12-15",
+			"publishedAt": "2026-12-15T16:58:08Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/62e8e4138c2c880118838ba3cb14b1b73ad913ed",
+			"body": "Clarify token usage for streaming inference spans (#726)"
+		},
 		{
 			"source": "genai",
 			"tag": "884fc6c",
