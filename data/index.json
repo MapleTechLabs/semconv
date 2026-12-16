@@ -1,6 +1,14 @@
 {
-	"generatedAt": "2026-12-15T16:58:08Z",
+	"generatedAt": "2026-12-16T05:05:18Z",
 	"releases": [
+		{
+			"source": "genai",
+			"tag": "45c88dc",
+			"version": "2026-12-16",
+			"publishedAt": "2026-12-16T05:05:18Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/45c88dc04630157f2a94ddcc648c7df709ab68cd",
+			"body": "Generate registry pages per signal and split docs per operation (#797)"
+		},
 		{
 			"source": "genai",
 			"tag": "62e8e41",
