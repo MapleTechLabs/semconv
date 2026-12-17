@@ -1,6 +1,14 @@
 {
-	"generatedAt": "2026-12-16T05:05:18Z",
+	"generatedAt": "2026-12-16T21:38:21Z",
 	"releases": [
+		{
+			"source": "genai",
+			"tag": "7eabaff",
+			"version": "2026-12-16.2",
+			"publishedAt": "2026-12-16T21:38:21Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/7eabaff722a6bcb188bb180297abb75258e5af33",
+			"body": "Make gen_ai.tool.call.result an object with value and parts (#676)"
+		},
 		{
 			"source": "genai",
 			"tag": "45c88dc",
