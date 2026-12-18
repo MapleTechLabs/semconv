@@ -1,6 +1,38 @@
 {
-	"generatedAt": "2026-12-16T21:38:21Z",
+	"generatedAt": "2026-12-18T04:45:11Z",
 	"releases": [
+		{
+			"source": "genai",
+			"tag": "be91a29",
+			"version": "2026-12-18.3",
+			"publishedAt": "2026-12-18T04:45:11Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/be91a29c007560828cf82358377c5cf9a6d4f1c9",
+			"body": "Refine rpc.server.call instead of grpc.server.call in a2a.grpc.server (#867)"
+		},
+		{
+			"source": "genai",
+			"tag": "a4bedcd",
+			"version": "2026-12-18.2",
+			"publishedAt": "2026-12-18T04:42:52Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/a4bedcda6f51f9a61746286c61761545401beb8c",
+			"body": "Add request attributes for model generation parameters to gen_ai.realtime_inference.client (#790)"
+		},
+		{
+			"source": "genai",
+			"tag": "10c8055",
+			"version": "2026-12-18",
+			"publishedAt": "2026-12-18T02:13:42Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/10c8055afa1945720cfe1c0560ac047d622059fb",
+			"body": "Update dependency open-telemetry/semantic-conventions to v1.46.0 (#846)"
+		},
+		{
+			"source": "spec",
+			"tag": "v1.64.0",
+			"version": "1.64.0",
+			"publishedAt": "2026-12-18T00:38:19Z",
+			"url": "https://github.com/open-telemetry/opentelemetry-specification/releases/tag/v1.64.0",
+			"body": "## Traces\r\n\r\n- Clarify OpenTelemetry TraceState handling (`ot` key, `th` and `rv` ABNF,\r\n  trailing-zero encoding, representable threshold range, and empty `ot` entry\r\n  deletion).\r\n  ([#5446](https://github.com/open-telemetry/opentelemetry-specification/pull/5446))\r\n- Add Development span `Type` field to the traces data model.\r\n  ([#5433](https://github.com/open-telemetry/opentelemetry-specification/pull/5433))\r\n- Clarify `ComposableRuleBased` predicate arguments, evaluation order, and\r\n  no-match fallback behavior.\r\n  ([#5456](https://github.com/open-telemetry/opentelemetry-specification/pull/5456))\r\n\r\n## Metrics\r\n\r\n- Recommend discarding non-finite input measurements from explicit and\r\n  exponential histogram aggregations before changing aggregation or exemplar\r\n  state.\r\n  ([#5487](https://github.com/open-telemetry/opentelemetry-specification/pull/5487))\r\n- Clarify that in `composable` View matching mode, View `attribute_keys` filters\r\n  replace the Instrument's `Attributes` advisory parameter rather than combining\r\n  with it via logical AND.\r\n  ([#5414](https://github.com/open-telemetry/opentelemetry-specification/pull/5414))\r\n- Mark metric `Start timestamps` specification as stable.\r\n  ([#5390](https://github.com/open-telemetry/opentelemetry-specification/pull/5390))\r\n\r\n## Common\r\n\r\n- Clarify SDK maintenance during API long-term support.\r\n  ([#5500](https://github.com/open-telemetry/opentelemetry-specification/pull/5500))\r\n- Mark reserved attributes in semantic conventions as Stable.\r\n  ([#5434](https://github.com/open-telemetry/opentelemetry-specification/pull/5434))\r\n- Specify mapping of boolean values to `AnyValue`'s `bool_value` field in\r\n  \"Mapping Arbitrary Data to OTLP AnyValue\".\r\n  ([#5429](https://github.com/open-telemetry/opentelemetry-specification/pull/5429))\r\n\r\n## Compatibility\r\n\r\n- Specify OpenMetrics Canonical Numbers formatting for Prometheus histogram `le`\r\n  and summary `quantile` label values.\r\n  ([#5501](https://github.com/open-telemetry/opentelemetry-specification/pull/5501))\r\n- Stabilize the Pull Metric Exporter section of the Prometheus Metrics Exporter\r\n  specification.\r\n  ([#5413](https://github.com/open-telemetry/opentelemetry-specification/pull/5413))\r\n- Remove `url.scheme` from Prometheus scraped-metric resource attributes,\r\n  downgrade `server.address` and `server.port` from `SHOULD` to `MAY`\r\n  (clarifying `server.port` as an integer), and scope the data-point-attribute\r\n  exclusion to scrape-derived attributes.\r\n  ([#5475](https://github.com/open-telemetry/opentelemetry-specification/pull/5475))\r\n- Stabilize the OpenTelemetry Exponential Histogram to Prometheus Native Histogram\r\n  with standard (exponential) schema transformation.\r\n  ([#5272](https://github.com/open-telemetry/opentelemetry-specification/pull/5272))\r\n- Clarify `OTLP -> Prometheus` resource attribute scoping for single-target\r\n  versus aggregated exporters and OTLP converters, empty `service.*` and\r\n  `job`/`instance` handling, and non-string attribute value conversion.\r\n  ([#5465](https://github.com/open-telemetry/opentelemetry-specification/pull/5465))\r\n- Specify how to resolve conflicting `target` info metrics when multiple\r\n  resources map to the same `job` and `instance` labels.\r\n  ([#5408](https://github.com/open-telemetry/opentelemetry-specification/pull/5408))\r\n- BREAKING: Remove the deprecated Zipkin exporter specification, including the\r\n  span transformation rules and SDK environment variable settings.\r\n  See the [Zipkin exporter migration guide](https://opentelemetry.io/blog/2025/deprecating-zipkin-exporters/).\r\n  ([#5514](https://github.com/open-telemetry/opentelemetry-specification/pull/5514))\r\n\r\n## Supplementary Guidelines\r\n\r\n- Add compliance matrix entries for injectable distributions and their injection mechanism contracts.\r\n  ([#5437](https://github.com/open-telemetry/opentelemetry-specification/pull/5437))\r\n\r\n## OTEPs\r\n\r\n- Add zstd as a specified OTLP compression codec.\r\n  ([#5321](https://github.com/open-telemetry/opentelemetry-specification/pull/5321))\r\n\r\n## New Contributors\r\n* @lizthegrey made their first contribution in https://github.com/open-telemetry/opentelemetry-specification/pull/5321\r\n* @xgbtxy made their first contribution in https://github.com/open-telemetry/opentelemetry-specification/pull/5429\r\n* @xrmx made their first contribution in https://github.com/open-telemetry/opentelemetry-specification/pull/5496"
+		},
 		{
 			"source": "genai",
 			"tag": "7eabaff",
