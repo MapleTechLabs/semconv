@@ -1,6 +1,14 @@
 {
-	"generatedAt": "2026-12-18T04:45:11Z",
+	"generatedAt": "2026-12-19T01:26:16Z",
 	"releases": [
+		{
+			"source": "genai",
+			"tag": "7e6570c",
+			"version": "2026-12-19",
+			"publishedAt": "2026-12-19T01:26:16Z",
+			"url": "https://github.com/open-telemetry/semantic-conventions-genai/commit/7e6570c0313ea70dd4c09b1c7d1cd39b2f8ae4b3",
+			"body": "Add *_ref attributes for all unbounded_size GenAI attributes and enforce via Rego policy (#704)"
+		},
 		{
 			"source": "genai",
 			"tag": "be91a29",
